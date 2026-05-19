@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Salon Testimonials</title>
+  <style>
+    body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: pink;
+}
+
+.testimonial-section {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+h1 {
+  color: #d63384;
+  margin-bottom: 40px;
+}
+
+.slider {
+  overflow: hidden;
+  max-width: 800px;
+  margin: auto;
+}
+
+.slides {
+  display: flex;
+  transition: transform 0.5s ease-in-out;
+}
+
+.card {
+  min-width: 100%;
+  background: plum;
+  margin: 0 10px;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px palevioletred;
+}
+
+.card p {
+  font-size: 18px;
+  color: #555;
+}
+
+.card h3 {
+  margin-top: 15px;
+  color: #d63384;
+}
+
+.stars {
+  color: gold;
+  font-size: 20px;
+  margin-top: 10px;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .card {
+    padding: 20px;
+  }
+}
+  </style>
+</head>
+<body>
+
+<section class="testimonial-section">
+  <h1>What Our Clients Say 💖</h1>
+
+  <div class="slider">
+    <div class="slides">
+
+      <div class="card">
+        <img src="a (31).jpg" width="500px" height="200px">
+        <p>"Amazing service! My skin feels so fresh and glowing."</p>
+        <h3>- Ayesha Khan</h3>
+        <div class="stars">⭐⭐⭐⭐⭐</div>
+      </div>
+
+      <div class="card">
+            <img src="a (47).jpg" width="500px" height="200px">
+        <p>"Best salon experience ever. Staff is super friendly!"</p>
+        <h3>- Sara Ali</h3>
+        <div class="stars">⭐⭐⭐⭐⭐</div>
+      </div>
+
+      <div class="card">
+            <img src="a (50).jpg" width="500px" height="200px">
+        <p>"Loved my haircut and facial. Highly recommended."</p>
+        <h3>- Hina Malik</h3>
+        <div class="stars">⭐⭐⭐⭐</div>
+      </div>
+
+    </div>
+  </div>
+
+</section>
+
+<script >
+
+let index = 0;
+
+function showSlide() {
+  const slides = document.querySelector('.slides');
+  const totalSlides = document.querySelectorAll('.card').length;
+
+  index++;
+  if (index >= totalSlides) {
+    index = 0;
+  }
+
+  slides.style.transform = `translateX(-${index * 100}%)`;
+}
+
+setInterval(showSlide, 3000);
+</script>
+<a href="Index.html"><button>Index</button></a>
+</body>
+</html>

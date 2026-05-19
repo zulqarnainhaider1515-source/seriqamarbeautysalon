@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Beauty Salon Membership</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: 'Segoe UI', sans-serif;
+        background: pink;
+    }
+
+    header {
+        text-align: center;
+        padding: 40px 20px;
+        background: #ff4d88;
+        color:purple;
+    }
+
+    header h1 {
+        margin: 0;
+        font-size: 36px;
+    }
+
+    .container {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 40px;
+        gap: 25px;
+    }
+
+    .card {
+        background: plum;
+        width: 300px;
+        border-radius: 15px;
+        box-shadow: 0 8px 20px purple;
+        padding: 25px;
+        text-align: center;
+        transition: 0.3s;
+        position: relative;
+    }
+
+    .card:hover {
+        transform: translateY(-10px);
+    }
+
+    .popular {
+        position: absolute;
+        top: -10px;
+        right: -10px;
+        background: gold;
+        color: black;
+        padding: 5px 10px;
+        border-radius: 10px;
+        font-size: 12px;
+        font-weight: bold;
+    }
+
+    .price {
+        font-size: 30px;
+        color: #ff4d88;
+        margin: 15px 0;
+    }
+
+    ul {
+        list-style: none;
+        padding: 0;
+    }
+
+    ul li {
+        padding: 8px 0;
+        border-bottom: 1px solid #eee;
+    }
+
+    button {
+        margin-top: 20px;
+        padding: 10px 20px;
+        border: none;
+        background: #ff4d88;
+        color: white;
+        border-radius: 25px;
+        cursor: pointer;
+        font-size: 16px;
+        transition: 0.3s;
+    }
+
+    button:hover {
+        background: #e6005c;
+    }
+
+    footer {
+        text-align: center;
+        padding: 20px;
+        background: #222;
+        color: white;
+    }
+
+    @media (max-width: 768px) {
+        .container {
+            flex-direction: column;
+            align-items: center;
+        }
+    }
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>✨ Beauty Salon Memberships ✨</h1>
+    <p>Choose the perfect package for your glow</p>
+</header>
+
+<div class="container">
+
+    <div class="card">
+        <h2>Basic</h2>
+        <p class="price">Rs. 2,999 / month</p>
+        <ul>
+            <li>2 Haircuts</li>
+            <li>1 Facial</li>
+            <li>Basic Manicure</li>
+        </ul>
+        <button onclick="selectPlan('Basic')">Choose Plan</button>
+    </div>
+
+    <div class="card">
+        <div class="popular">Popular</div>
+        <h2>Standard</h2>
+        <p class="price">Rs. 5,999 / month</p>
+        <ul>
+            <li>4 Haircuts</li>
+            <li>2 Facials</li>
+            <li>Manicure & Pedicure</li>
+            <li>Hair Spa</li>
+        </ul>
+        <button onclick="selectPlan('Standard')">Choose Plan</button>
+    </div>
+
+    <div class="card">
+        <h2>Premium</h2>
+        <p class="price">Rs. 9,999 / month</p>
+        <ul>
+            <li>Unlimited Haircuts</li>
+            <li>4 Facials</li>
+            <li>Full Body Spa</li>
+            <li>Bridal Makeup Discount</li>
+        </ul>
+        <button onclick="selectPlan('Premium')">Choose Plan</button>
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 Beauty Salon | All Rights Reserved</p>
+</footer>
+
+<script>
+function selectPlan(plan) {
+    alert("You selected the " + plan + " package!");
+}
+</script>
+<a href="Index.html"><button>Index</button></a>
+</body>
+</html>

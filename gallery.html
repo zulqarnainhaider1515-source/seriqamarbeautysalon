@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Salon Gallery</title>
+  <style>
+    body {
+  font-family: 'Poppins', sans-serif;
+  background: #fff5f7;
+  margin: 0;
+}
+
+.gallery {
+  text-align: center;
+  padding: 40px;
+}
+
+h1 {
+  color: #d63384;
+}
+
+/* Filters */
+.filters button {
+  margin: 10px;
+  padding: 10px 20px;
+  border: none;
+  background: #f8cdda;
+  cursor: pointer;
+  border-radius: 20px;
+}
+
+.filters button:hover {
+  background: #d63384;
+  color: white;
+}
+
+/* Grid */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.item img {
+  width: 100%;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+
+.item img:hover {
+  transform: scale(1.05);
+}
+
+/* Lightbox */
+#lightbox {
+  display: none;
+  position: fixed;
+  background: rgba(0,0,0,0.8);
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+#lightbox img {
+  display: block;
+  max-width: 80%;
+  margin: 100px auto;
+  border-radius: 10px;
+}
+  </style>
+</head>
+<body>
+
+<section class="gallery">
+  <h1>Our Work</h1>
+
+  <!-- Filter Buttons -->
+  <div class="filters">
+    <button onclick="filterSelection('all')">All</button>
+    <button onclick="filterSelection('hair')">Hair</button>
+    <button onclick="filterSelection('makeup')">Makeup</button>
+    <button onclick="filterSelection('nails')">Nails</button>
+  </div>
+
+  <!-- Image Grid -->
+  <div class="grid">
+    <div class="item hair"><img src="a (11).jpg" onclick="openLightbox(this)"></div>
+    <div class="item makeup"><img src="a (3).jpg" onclick="openLightbox(this)"></div>
+    <div class="item nails"><img src="a (17).jpg" onclick="openLightbox(this)"></div>
+  </div>
+</section>
+
+<!-- Lightbox -->
+<div id="lightbox" onclick="closeLightbox()">
+  <img id="lightbox-img">
+</div>
+
+<script>
+function filterSelection(category) {
+  let items = document.getElementsByClassName("item");
+
+  for (let i = 0; i < items.length; i++) {
+    if (category === "all" || items[i].classList.contains(category)) {
+      items[i].style.display = "block";
+    } else {
+      items[i].style.display = "none";
+    }
+  }
+}
+function openLightbox(img) {
+  document.getElementById("lightbox").style.display = "block";
+  document.getElementById("lightbox-img").src = img.src;
+}
+
+function closeLightbox() {
+  document.getElementById("lightbox").style.display = "none";
+}
+</script>
+<a href="Index.html"><button>Index</button></a>
+</body>
+</html>

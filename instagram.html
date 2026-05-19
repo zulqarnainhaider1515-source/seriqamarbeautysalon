@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sari Qamar Beauty Salon</title>
+  <style>
+    body {
+  font-family: Arial;
+  background:pink;
+  margin: 0;
+}
+
+.profile {
+  text-align: center;
+  padding: 20px;
+  background: lightcoral;
+  color:purple;
+}
+
+.profile-pic {
+  width: 100px;
+  border-radius: 50%;
+}
+
+button {
+  padding: 10px 20px;
+  background: #e1306c;
+  color: white;
+  border: none;
+  border-radius: 5px;
+
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 5px;
+}
+
+.gallery img {
+  width: 100%;
+}
+  </style>
+</head>
+<body>
+
+  <div class="profile">
+     <img src="images (31).jpg" class="profile-pic">
+    <img src="images (42).jpg" class="profile-pic">
+ <img src="download (50).jpg" class="profile-pic">
+  <img src="download (69).jpg" class="profile-pic">
+   <img src="download (58).jpg" class="profile-pic">
+    <img src="download (11).jpg" class="profile-pic">
+    <h2>Sari Qamar Beauty Salon</h2>
+    <p>Hair | Makeup | Skincare | Nail Extension | Manicure & Pedicure | Threading</p>
+    <button>Book Now</button>
+  </div>
+
+  <div class="gallery">
+    <img src="a (37).jpg">
+    <img src="a (35).jpg">
+    <img src="a (40).jpg">
+  </div>
+<a href="https://instagram.com/your_salon" target="_blank">
+  Visit our Instagram
+</a><br><br>
+<a href="Index.html"><button>Index</button></a>
+
+
+  <script >
+const images = document.querySelectorAll(".gallery img");
+
+images.forEach(img => {
+  img.addEventListener("click", () => {
+    alert("You clicked an image!");
+  });
+});
+  </script>
+
+</body>
+</html>

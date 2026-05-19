@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Salon Contact</title>
+  <style>
+    body {
+  font-family: Arial, sans-serif;
+  background: pink;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  background:plum;
+  padding: 30px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 4px 10px white;
+}
+
+h1 {
+  color: #d81b60;
+}
+
+input {
+  padding: 10px;
+  width: 80%;
+  margin: 10px 0;
+  border: 1px solid purple;
+  border-radius: 8px;
+}
+
+button {
+  padding: 10px 20px;
+  background: #d81b60;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #ad1457;
+}
+
+#message {
+  margin-top: 15px;
+  font-weight: bold;
+}
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>Beauty Salon</h1>
+    <p>Enter your phone number to book an appointment</p>
+ <select>
+  <option>+92</option>
+  <option>+91</option>
+  <option>+1</option>
+</select>
+    <form id="phoneForm">
+      <input 
+        type="tel" 
+        id="phone" 
+        placeholder="Enter your phone number" 
+        required
+      >
+      <button type="submit">Submit</button>
+    </form>
+
+    <p id="message"></p>
+  </div><br><br>
+  
+
+  <script >
+document.getElementById("phoneForm").addEventListener("submit", function(e) {
+  e.preventDefault();
+
+  let phone = document.getElementById("phone").value;
+  let message = document.getElementById("message");
+
+  // Simple phone validation (10–15 digits)
+  let phonePattern = /^[0-9]{10,15}$/;
+
+  if (phonePattern.test(phone)) {
+    message.style.color = "green";
+    message.textContent = "Thank you! We will contact you soon 💖";
+  } else {
+    message.style.color = "red";
+    message.textContent = "Please enter a valid phone number.";
+  }
+});
+  </script>
+ <a href="Index.html"><button>Index</button></a>
+</body>
+</html>

@@ -1,0 +1,81 @@
+<?php include "db.php"; ?>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Privacy Policy - Beauty Salon</title>
+    <style>
+        body {
+    font-family: Arial;
+    background: #fff0f5;
+    margin: 0;
+}
+
+.container {
+    width: 60%;
+    margin: auto;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+}
+
+h1 {
+    text-align: center;
+    color: #d63384;
+}
+
+button {
+    background: #d63384;
+    color: white;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+}
+
+input, textarea {
+    width: 100%;
+    margin: 10px 0;
+    padding: 8px;
+}
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Privacy Policy</h1>
+    <p>Welcome to our Beauty Salon. Your privacy is important to us.</p>
+
+    <h2>Information We Collect</h2>
+    <p>We collect your name, phone number, email, and appointment details.</p>
+
+    <h2>How We Use Information</h2>
+    <p>Your data is used for booking appointments and customer support.</p>
+
+    <h2>Data Protection</h2>
+    <p>We keep your data secure and do not sell it.</p>
+
+    <h2>Your Rights</h2>
+    <p>You can request to update or delete your data anytime.</p>
+
+    <button onclick="showContact()">Contact Us</button>
+
+    <div id="contactBox" style="display:none;">
+        <form method="POST">
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+            <textarea name="message" placeholder="Your Message"></textarea>
+            <button type="submit" name="submit">Send</button>
+        </form>
+    </div>
+</div>
+
+<script >
+function showContact() {
+    let box = document.getElementById("contactBox");
+    box.style.display = "block";
+}
+</script>
+<a href="Index.html"><button>Index</button></a>
+</body>
+</html>

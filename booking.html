@@ -1,0 +1,133 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Beauty Salon Booking</title>
+  <style>
+    body {
+  font-family: Arial;
+  background: #f8f8f8;
+  text-align: center;
+}
+
+form {
+  background: white;
+  padding: 20px;
+  margin: 20px auto;
+  width: 300px;
+  border-radius: 10px;
+}
+
+input, select, button {
+  display: block;
+  margin: 10px auto;
+  padding: 8px;
+  width: 90%;
+}
+
+button {
+  background: #ff69b4;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #ff1493;
+}
+  </style>
+</head>
+<body>
+
+<h1>Seri Qamar Beauty Salon Booking</h1>
+
+<form id="bookingForm">
+  <input type="text" id="name" placeholder="Your Name" required>
+  <input type="email" id="email" placeholder="Email" required>
+
+  <select id="service">
+    <option>Haircut</option>
+    <option>Facial</option>
+    <option>Makeup</option>
+  </select>
+
+  <input type="date" id="date" required>
+  <input type="time" id="time" required>
+
+  <button type="submit">Book Appointment</button>
+</form>
+
+<h2>Cancellation Policy</h2>
+<ul>
+  <li>Cancel at least 24 hours before appointment</li>
+  <li>Late cancellation: 50% charge</li>
+  <li>No show: full charge</li>
+</ul>
+
+<h2>Your Bookings</h2>
+<div id="bookingList"></div>
+
+<script >
+let bookings = JSON.parse(localStorage.getItem("bookings")) || [];
+
+const form = document.getElementById("bookingForm");
+const bookingList = document.getElementById("bookingList");
+
+form.addEventListener("submit", function(e) {
+  e.preventDefault();
+
+  const booking = {
+    id: Date.now(),
+    name: document.getElementById("name").value,
+    email: document.getElementById("email").value,
+    service: document.getElementById("service").value,
+    date: document.getElementById("date").value,
+    time: document.getElementById("time").value
+  };
+
+  bookings.push(booking);
+  localStorage.setItem("bookings", JSON.stringify(bookings));
+
+  displayBookings();
+  form.reset();
+});
+
+function displayBookings() {
+  bookingList.innerHTML = "";
+
+  bookings.forEach(b => {
+    const div = document.createElement("div");
+
+    div.innerHTML = `
+      <p>${b.name} - ${b.service} (${b.date} ${b.time})</p>
+      <button onclick="cancelBooking(${b.id})">Cancel</button>
+    `;
+
+    bookingList.appendChild(div);
+  });
+}
+
+function cancelBooking(id) {
+  const booking = bookings.find(b => b.id === id);
+
+  const now = new Date();
+  const bookingTime = new Date(booking.date + " " + booking.time);
+
+  const diffHours = (bookingTime - now) / (1000 * 60 * 60);
+
+  if (diffHours < 24) {
+    alert("Late cancellation: 50% charge applies!");
+  }
+
+  bookings = bookings.filter(b => b.id !== id);
+  localStorage.setItem("bookings", JSON.stringify(bookings));
+
+  displayBookings();
+}
+
+displayBookings();
+
+</script>
+<a href="Index.html"><button>Index</button></a>
+</body>
+</html>

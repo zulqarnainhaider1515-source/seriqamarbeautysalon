@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Glow Beauty Salon</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: pink;
+      color: #333;
+    }
+
+    header {
+      background: #ff6f91;
+      padding: 15px 50px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      color:purple;
+    }
+
+    header h1 {
+      font-size: 24px;
+    }
+
+    nav a {
+      color: purple;
+      margin-left: 20px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .hero {
+      height: 90vh;
+      background: url('https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9') no-repeat center/cover;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: purple;
+    }
+
+    .hero h2 {
+      font-size: 48px;
+      background: rgba(0,0,0,0.5);
+      padding: 20px;
+      border-radius: 10px;
+    }
+
+    .btn {
+      margin-top: 20px;
+      padding: 12px 25px;
+      background: #ff6f91;
+      color: white;
+      border: none;
+      cursor: pointer;
+      border-radius: 25px;
+      font-size: 16px;
+    }
+
+    section {
+      padding: 50px;
+      text-align: center;
+      color: purple;
+    }
+
+    .services {
+      display: flex;
+      justify-content: space-around;
+      flex-wrap: wrap;color: purple;
+    }
+
+    .card {
+      width: 250px;
+      margin: 20px;
+      padding: 20px;
+      border-radius: 10px;
+      background: pink;
+      box-shadow: 0 0 10px purple;
+    }
+
+    .gallery img {
+      width: 30%;
+      margin: 10px;
+      border-radius: 10px;
+    }
+
+    .testimonial {
+      background: #ffe0e9;
+      margin: 20px auto;
+      padding: 20px;
+      border-radius: 10px;
+      width: 60%;
+    }
+
+    footer {
+      background: #333;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    @media(max-width: 768px) {
+      .services {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .gallery img {
+        width: 90%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Seri Qamar Beauty Salon</h1>
+  <nav>
+    <a href="#services">Services</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div>
+    <h2>Enhance Your Natural Beauty</h2>
+    <button class="btn" onclick="bookNow()">Book Appointment</button>
+  </div>
+</section>
+
+<section id="services">
+  <h2>Our Services</h2>
+  <div class="services">
+    <div class="card">
+      <h3>Hair Styling</h3>
+      <p>Professional haircuts and styling.</p>
+    </div>
+    <div class="card">
+      <h3>Facials</h3>
+      <p>Glow-enhancing facial treatments.</p>
+    </div>
+    <div class="card">
+      <h3>Makeup</h3>
+      <p>Bridal and party makeup services.</p>
+    </div>
+  </div>
+</section>
+
+<section id="gallery">
+  <h2>Gallery</h2>
+  <div class="gallery">
+    <img src="https://images.unsplash.com/photo-1519741497674-611481863552">
+    <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e">
+    <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348">
+  </div>
+</section>
+
+<section id="reviews">
+  <h2>What Our Clients Say</h2>
+  <div class="testimonial">
+    <p>"Amazing service! I loved my new look."</p>
+    <strong>- Sarah</strong>
+  </div>
+  <div class="testimonial">
+    <p>"Best salon experience ever!"</p>
+    <strong>- Ayesha</strong>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact Us</h2>
+  <p>📍 Your City | 📞 0303-0794545</p>
+  <button class="btn" onclick="bookNow()">Book Now</button>
+</section>
+
+<footer>
+  <p>© 2026 Seri Qamar Beauty Salon</p>
+</footer>
+
+<script>
+  function bookNow() {
+    alert("Booking feature coming soon!");
+  }
+</script>
+<a href="Index.html"><button>Index</button></a>
+</body>
+</html>

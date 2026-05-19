@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Nail Extensions | Beauty Salon</title>
+  <style>
+    body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #fff0f5;
+  color: #333;
+}
+
+header {
+  background: #ff69b4;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+.services {
+  padding: 20px;
+  text-align: center;
+}
+
+.card {
+  background: palevioletred;
+  margin: 10px;
+  padding: 25px;
+  border-radius: 10px;
+  display: inline-block;
+  width: 400px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.gallery img {
+  width: 350px;
+  margin: 10px;
+  border-radius: 10px;
+}
+
+.booking {
+  text-align: center;
+  padding: 20px;
+}
+
+button {
+  background: #ff69b4;
+  color: white;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+}
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Sari Qamar Nails Studio</h1>
+    <p>Perfect Nail Extensions for Every Style</p>
+  </header>
+
+  <section class="services">
+    <h2>Our Nail Extension Services</h2>
+    <div class="card">
+      <h3>Acrylic Extensions</h3>
+      <p>Durable and stylish nail extensions.</p>
+      <img src="download (61).jpg">
+          <img src="download (62).jpg">
+              <img src="images (63).jpg">
+      <span>PKR 3000</span>
+      
+    </div>
+
+    <div class="card">
+      <h3>Gel Extensions</h3>
+      <p>Natural look with glossy finish.</p>
+          <img src="download (65).jpg">
+              <img src="images (64).jpg">
+                  <img src="download (68).jpg">
+      <span>PKR 3500</span>
+    </div>
+  </section>
+
+  <section class="gallery">
+    <h2>Our Work</h2>
+    <img src="download (69).jpg" alt="Nail Design">
+    <img src="download (70).jpg" alt="Nail Design">
+     <img src="images (65).jpg" alt="Nail Design">
+  </section>
+
+  <section class="booking">
+    <h2>Book Appointment</h2>
+    <form id="bookingForm">
+      <input type="text" placeholder="Your Name" required><br><br>
+      <input type="date" required><br><br>
+      <button type="submit">Book Now</button>
+    </form>
+    <p id="message"></p>
+  </section>
+<a href="Index.html"><button>Index</button></a>
+  <script>
+document.getElementById("bookingForm").addEventListener("submit", function(e) {
+  e.preventDefault();
+
+  document.getElementById("message").textContent =
+    "Appointment booked successfully!";
+});
+  </script>
+</body>
+</html>

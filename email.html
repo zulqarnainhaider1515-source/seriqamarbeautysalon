@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Beauty Salon Contact</title>
+  <style>
+    body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #fbc2eb, #a6c1ee);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  background: pink;
+  padding: 30px;
+  border-radius: 15px;
+  width: 350px;
+  text-align: center;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+}
+
+h1 {
+  color: #d63384;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 8px;
+  border: 1px solid purple;
+}
+
+button {
+  background: #d63384;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #b02a6f;
+}
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <h1>Glow Beauty Salon</h1>
+  <p>Book your appointment or send us a message 💖</p>
+
+  <form id="contactForm">
+    <input type="text" id="name" placeholder="Your Name" required>
+    <input type="email" id="email" placeholder="Your Email" required>
+    <input type="tel" id="phone" placeholder="Phone Number">
+    
+    <select id="service">
+      <option value="">Select Service</option>
+      <option>Facial</option>
+      <option>Hair Styling</option>
+      <option>Makeup</option>
+      <option>Manicure/Pedicure</option>
+    </select>
+
+    <textarea id="message" placeholder="Your Message"></textarea>
+
+    <button type="submit">Send Message</button>
+  </form>
+
+  <p id="status"></p>
+</div>
+
+<script >
+document.getElementById("contactForm").addEventListener("submit", function(e) {
+  e.preventDefault();
+
+  let name = document.getElementById("name").value;
+  let email = document.getElementById("email").value;
+
+  if(name === "" || email === "") {
+    document.getElementById("status").innerText = "Please fill all required fields!";
+    return;
+  }
+
+  // Simulate sending email
+  document.getElementById("status").innerText = "Message sent successfully 💌";
+  
+  this.reset();
+});
+</script>
+<a href="Index.html"><button>Index</button></a>
+</body>
+</html>

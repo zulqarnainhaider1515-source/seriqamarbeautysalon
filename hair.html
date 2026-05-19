@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Hair Services - Beauty Salon</title>
+  <style>
+    body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: #fff5f8;
+}
+
+header {
+  text-align: center;
+  background-color: #ff4d6d;
+  color: white;
+  padding: 20px;
+}
+
+.services {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 30px;
+  flex-wrap: wrap;
+}
+
+.service-card {
+  background: white;
+  padding: 20px;
+  width: 250px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  text-align: center;
+  transition: 0.3s;
+}
+
+.service-card:hover {
+  transform: scale(1.05);
+}
+
+.price {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+  color: #ff4d6d;
+}
+
+.booking {
+  text-align: center;
+  margin: 20px;
+}
+
+button {
+  padding: 12px 25px;
+  border: none;
+  background-color: #ff4d6d;
+  color: white;
+  font-size: 16px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #e63950;
+}
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>Our Hair Services</h1>
+    <p>Professional care for your perfect look</p>
+  </header>
+
+  <!-- Services Section -->
+  <section class="services">
+
+    <div class="service-card">
+      <h2>Haircut</h2>
+      <p>Stylish cuts tailored to your personality.</p>
+      <img src="download (14).jpg">
+       <img src="download (38).jpg">
+      <span class="price">$20</span>
+    </div>
+
+    <div class="service-card">
+      <h2>Hair Coloring</h2>
+      <p>Premium color treatments and highlights.</p>
+      <img src="download (25).jpg">
+       <img src="download (41).jpg">
+      <span class="price">$50</span>
+    </div>
+
+    <div class="service-card">
+      <h2>Hair Styling</h2>
+      <p>Perfect styling for events and daily looks.</p>
+      <img src="download (5).jpg">
+       <img src="images (51).jpg">
+      <span class="price">$30</span>
+    </div>
+
+  </section>
+
+  <!-- Booking Button -->
+  <div class="booking">
+    <button onclick="bookNow()"><a href="booknow1.html">Book Appointment</a></button>
+  </div>
+
+<select onchange="filterServices(this.value)">
+  <option value="all">All</option>
+  <option value="cut">Haircut</option>
+  <option value="color">Coloring</option>
+  <option value="styling">Styling</option>
+</select><br><br>
+<img src="images (45).jpg" alt="Haircut"><img src="download (39).jpg"><img src="images (46).jpg"><img src="images (47).jpg">
+<img src="images (32).jpg"><img src="images (49).jpg"><br><br><br>
+  
+  <script>
+    function filterServices(category) {
+  let cards = document.querySelectorAll(".service-card");
+
+  cards.forEach(card => {
+    if (category === "all" || card.innerText.toLowerCase().includes(category)) {
+      card.style.display = "block";
+    } else {
+      card.style.display = "none";
+    }
+  });}
+  
+  </script>
+  <a href="Index.html"><button>Index</button></a>
+</body>
+</html>

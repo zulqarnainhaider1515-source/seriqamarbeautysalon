@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Salon Offers</title>
+  <style>
+    body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: pink;
+}
+
+header {
+  text-align: center;
+  background: #ff4d6d;
+  color: purple;
+  padding: 30px;
+}
+
+.offers {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  padding: 20px;
+}
+
+.card {
+  background:pink;
+  margin: 15px;
+  padding: 20px;
+  width: 250px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px purple;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.price {
+  font-size: 20px;
+  color: #ff4d6d;
+}
+
+button {
+  background: #ff4d6d;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #e63950;
+}
+
+.newsletter {
+  text-align: center;
+  padding: 30px;
+  background: plum;
+}
+
+.newsletter input {
+  padding: 10px;
+  width: 200px;
+  margin-right: 10px;
+}
+
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #ff4d6d;
+  color:purple;
+}
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Seri Qamar Beauty Salon</h1>
+  <p>Exclusive Offers & Discounts</p>
+</header>
+
+<section class="offers">
+
+  <div class="card">
+    <h2>Hair Styling</h2>
+    <p class="price"><del>$50</del> $35</p>
+    <p>Flat 30% OFF on all hair styling services</p>
+    <button onclick="bookOffer('Hair Styling')">Book Now</button>
+  </div>
+
+  <div class="card">
+    <h2>Bridal Makeup</h2>
+    <p class="price"><del>$200</del> $150</p>
+    <p>Special wedding season discount</p>
+    <button onclick="bookOffer('Bridal Makeup')">Book Now</button>
+  </div>
+
+  <div class="card">
+    <h2>Facial Treatment</h2>
+    <p class="price"><del>$80</del> $55</p>
+    <p>Glow facial package limited time offer</p>
+    <button onclick="bookOffer('Facial')">Book Now</button>
+  </div>
+
+</section>
+
+<section class="newsletter">
+  <h2>Get More Deals!</h2>
+  <input type="email" id="email" placeholder="Enter your email">
+  <button onclick="subscribe()">Subscribe</button>
+  <p id="msg"></p>
+</section>
+
+<footer>
+  <p>© 2026 Seri Qamar Beauty Salon</p>
+</footer>
+
+<script >
+function bookOffer(service) {
+  alert("You selected: " + service + "\nBooking confirmed!");
+}
+
+function subscribe() {
+  let email = document.getElementById("email").value;
+  let msg = document.getElementById("msg");
+
+  if (email === "") {
+    msg.innerText = "Please enter email!";
+    msg.style.color = "red";
+  } else {
+    msg.innerText = "Subscribed successfully!";
+    msg.style.color = "green";
+  }
+}
+</script>
+<a href="Index.html"><button>Index</button></a>
+</body>
+</html>

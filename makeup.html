@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Beauty Salon - Makeup</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: pink;
+      color: #333;
+    }
+
+    header {
+      background: url('https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9') no-repeat center/cover;
+      height: 80vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color:plum;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      background: rgba(0,0,0,0.5);
+      padding: 15px;
+    }
+
+    section {
+      padding: 50px 20px;
+      text-align: center;
+    }
+
+    .services {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    .card {
+      background: palevioletred;
+      padding: 20px;
+      width: 250px;
+      border-radius: 10px;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+      background: #ffe4ec;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 15px;
+    }
+
+    .gallery img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    button {
+      padding: 12px 25px;
+      background: #ff4d88;
+      border: none;
+      color: white;
+      font-size: 16px;
+      border-radius: 25px;
+      cursor: pointer;
+      margin-top: 20px;
+    }
+
+    button:hover {
+      background: #e6005c;
+    }
+
+    footer {
+      background: #222;
+      color: #ccc;
+      padding: 20px;
+      text-align: center;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>Glow Up With Our Makeup Experts</h1>
+  </header>
+
+  <section>
+    <h2>Our Makeup Services</h2>
+    <div class="services">
+      <div class="card">
+        <h3>Bridal Makeup</h3>
+        <p>Elegant and flawless bridal looks.</p>
+        <img src="images (39).jpg">
+               <img src="download (29).jpg">
+      </div>
+
+      <div class="card">
+        <h3>Party Makeup</h3>
+        <p>Get ready to shine at any event.</p>
+               <img src="images (41).jpg">
+                      <img src="download (52).jpg">
+      </div>
+
+      <div class="card">
+        <h3>HD Makeup</h3>
+        <p>Perfect skin finish for photos.</p>
+               <img src="images (60).jpg">
+                      <img src="download (55).jpg">
+      </div>
+
+      <div class="card">
+        <h3>Natural Look</h3>
+        <p>Soft and subtle everyday beauty.</p>
+               <img src="images (59).jpg">
+                      <img src="download (53).jpg">
+      </div>
+    </div>
+
+    <button onclick="bookNow()">Book Appointment</button>
+  </section>
+
+  <section>
+    <h2>Our Work</h2>
+    <div class="gallery">
+      <img src="images (28).jpg">
+      <img src="images (29).jpg">
+      <img src="images (30).jpg">
+      <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9">
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Beauty Salon | All Rights Reserved</p>
+  </footer>
+
+  <script>
+    function bookNow() {
+      alert("Thank you! Booking feature coming soon.");
+    }
+  </script>
+<a href="Index.html"><button>Index</button></a>
+</body>
+</html>

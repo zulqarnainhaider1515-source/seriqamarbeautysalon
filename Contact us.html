@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Beauty Salon - Contact Us</title>
+    <style>
+        body {
+    font-family: 'Arial', sans-serif;
+    background-color: pink;
+    margin: 0;
+}
+
+.contact {
+    text-align: center;
+    padding: 50px;
+}
+
+.contact h1 {
+    color: #d63384;
+}
+
+.contact-container {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+
+.contact-info {
+    max-width: 300px;
+    text-align: left;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+}
+
+input, textarea {
+    margin: 10px 0;
+    padding: 10px;
+    border: 1px solid purple;
+    border-radius: 8px;
+}
+
+button {
+    background-color: #d63384;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #b02a6f;
+}
+    </style>
+</head>
+<body>
+
+<section class="contact">
+    <h1>Contact Us</h1>
+
+    <div class="contact-container">
+
+        <!-- Salon Info -->
+        <div class="contact-info">
+            <h2>Visit Our Salon</h2>
+            <p>📍 Main Street, Sangla Hill</p>
+            <p>📞 +92 303 0794545</p>
+            <p>📧 info@sariqamarbeautysalon.com</p>
+            <p>🕒 Mon - Sun: 10am - 8pm</p>
+        </div>
+
+        <!-- Contact Form -->
+        <form id="contactForm">
+            <input type="text" id="name" placeholder="Your Name" required>
+            <input type="email" id="email" placeholder="Your Email" required>
+            <textarea id="message" placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+
+    </div>
+</section>
+<iframe src="https://maps.google.com/maps?q=lahore&t=&z=13&ie=UTF8&iwloc=&output=embed"></iframe>
+
+<a href="https://wa.me/923001234567" target="_blank"><br><br>
+    Chat on WhatsApp
+</a><br><br>
+   <button><a href="appointment.html">Book Appointment</a></button>
+
+
+<script >
+    document.getElementById("contactForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    let name = document.getElementById("name").value;
+    let email = document.getElementById("email").value;
+    let message = document.getElementById("message").value;
+
+    if (name === "" || email === "" || message === "") {
+        alert("Please fill all fields!");
+    } else {
+        alert("Message sent successfully!");
+    }
+});
+</script>
+<a href="Index.html"><button>Index</button></a>
+</body>
+</html>

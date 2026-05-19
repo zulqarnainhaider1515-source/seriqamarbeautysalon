@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Facial Services</title>
+  <style>
+    body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background:  pink;
+}
+
+.hero {
+  background: url('facial.jpg') center/cover no-repeat;
+  color: purple;
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.hero h1 {
+  font-size: 3rem;
+}
+
+.services {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 40px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: palevioletred;
+  padding: 20px;
+  width: 250px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  text-align: center;
+
+}
+
+.card span {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+  color: #d63384;
+}
+
+button {
+  background: #d63384;
+  color: white;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #b02a6f;
+}
+
+.booking {
+  text-align: center;
+  margin: 30px;
+}
+  </style>
+</head>
+<body>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>Facial Treatments</h1>
+    <p>Glow naturally with our premium skincare services</p>
+  </section>
+
+  <!-- Services -->
+  <section class="services">
+    <div class="card">
+      <h2>Classic Facial</h2>
+      <p>Deep cleansing and hydration for glowing skin.</p>
+      <img src="images (52).jpg">
+      <img src="images (55).jpg">
+      <span>$25</span>
+    </div>
+
+    <div class="card">
+      <h2>Gold Facial</h2>
+      <p>Luxury treatment for radiant and youthful skin.</p>
+      <img src="images (56).jpg">
+      <img src="images (57).jpg">
+      <span>$40</span>
+    </div>
+
+    <div class="card">
+      <h2>Acne Treatment</h2>
+      <p>Special care for acne-prone skin.</p>
+      <img src="images (58).jpg">
+      <img src="download (50).jpg">
+      <span>$30</span>
+    </div>
+  </section>
+
+  <!-- Booking Button -->
+  <div class="booking">
+    <button onclick="bookNow()">Book Now</button>
+  </div>
+<a href="Beauty Saloon.html">Go to main page</a> 
+  <script>
+function bookNow() {
+  alert("Booking feature coming soon!");
+}
+  </script>
+  <a href="Index.html"><button>Index</button></a>
+</body>
+</html>

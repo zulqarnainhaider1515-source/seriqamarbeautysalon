@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Beauty Salon Policies</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: pink;
+            color: #333;
+        }
+
+        header {
+            background: #e91e63;
+            color: purple;
+            padding: 20px;
+            text-align: center;
+        }
+
+        h1 {
+            margin: 0;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 30px auto;
+            padding: 20px;
+        }
+
+        .policy {
+            background: pink;
+            margin-bottom: 15px;
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 0 3px 8px purple;
+            cursor: pointer;
+        }
+
+        .policy h3 {
+            margin: 0;
+            color: #e91e63;
+        }
+
+        .content {
+            display: none;
+            margin-top: 10px;
+            color:white;
+        }
+
+        button {
+            background: #e91e63;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-top: 20px;
+        }
+
+        button:hover {
+            background: #c2185b;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #f8bbd0;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1> Seri Qamar Beauty Salon Policies</h1>
+    <p>Your comfort and satisfaction are our priority</p>
+</header>
+
+<div class="container">
+
+    <div class="policy" onclick="toggleContent(this)">
+        <h3>📅 Appointment Policy</h3>
+        <div class="content">
+            <p>Please arrive 10 minutes before your appointment. Late arrivals may result in reduced service time.</p>
+        </div>
+    </div>
+
+    <div class="policy" onclick="toggleContent(this)">
+        <h3>❌ Cancellation Policy</h3>
+        <div class="content">
+            <p>Cancellations must be made at least 24 hours in advance to avoid charges.</p>
+        </div>
+    </div>
+
+    <div class="policy" onclick="toggleContent(this)">
+        <h3>💳 Payment Policy</h3>
+        <div class="content">
+            <p>We accept cash, debit cards, and major credit cards. Full payment is required after service.</p>
+        </div>
+    </div>
+
+    <div class="policy" onclick="toggleContent(this)">
+        <h3>🧼 Hygiene Policy</h3>
+        <div class="content">
+            <p>We maintain strict hygiene standards. All tools are sanitized after each use.</p>
+        </div>
+    </div>
+
+    <button onclick="showAlert()">Book Appointment</button>
+
+</div>
+
+<footer>
+    <p>© 2026 Beauty Salon | All Rights Reserved</p>
+</footer>
+
+<script>
+    function toggleContent(element) {
+        let content = element.querySelector(".content");
+
+        if (content.style.display === "block") {
+            content.style.display = "none";
+        } else {
+            content.style.display = "block";
+        }
+    }
+
+    function showAlert() {
+        alert("Thank you! Redirecting to booking page...");
+    }
+</script>
+<a href="Index.html"><button>Index</button></a>
+</body>
+</html>

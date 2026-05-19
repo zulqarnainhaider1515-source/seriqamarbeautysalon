@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Beauty Salon</title>
+<style>
+    body {
+    font-family: Arial, sans-serif;
+    background-color: #fff0f5;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+header {
+    background-color: #ff69b4;
+    color: white;
+    padding: 20px;
+}
+
+.services {
+    margin: 20px;
+}
+
+.service-card {
+    background: white;
+    border-radius: 10px;
+    padding: 15px;
+    margin: 15px;
+    display: inline-block;
+    width: 250px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+button {
+    background-color: #ff69b4;
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background-color: #ff1493;
+}
+</style>
+</head>
+<body>
+
+    <header>
+        <h1>Sari Qamar  Beauty Salon</h1>
+        <p>Your Beauty, Our Passion</p>
+    </header>
+
+    <section class="services">
+        <h2>Our Services</h2>
+
+        <div class="service-card">
+            <h3>Manicure</h3>
+            <p>Cleaning, shaping, cuticle care, and nail polish.</p>
+            <img src="images (61).jpg">
+            <img src="download (57).jpg">
+            <button onclick="bookService('Manicure')">Book Now</button>
+        </div>
+
+        <div class="service-card">
+            <h3>Pedicure</h3>
+            <p>Foot soak, exfoliation, nail care, and massage.</p>
+            <img src="images (62).jpg">
+            <img src="download (59).jpg">
+            <button onclick="bookService('Pedicure')">Book Now</button>
+        </div>
+    </section>
+
+    <script >
+function bookService(serviceName) {
+    alert("You have selected " + serviceName + ". Booking coming soon!");
+}
+function bookService(serviceName) {
+    let name = prompt("Enter your name:");
+    alert(name + ", your " + serviceName + " appointment request is received!");
+}
+    </script>
+    <a href="Index.html"><button>Index</button></a>
+</body>
+</html>

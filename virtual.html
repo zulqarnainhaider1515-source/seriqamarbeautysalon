@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Beauty Salon Virtual Tour</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: pink;
+}
+
+/* Hero Section */
+.hero {
+    height: 80vh;
+    background: url('https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9') center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: purple;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 50px;
+    background: rgba(0,0,0,0.5);
+    
+    padding: 20px;
+}
+
+/* Gallery */
+.gallery {
+    padding: 40px;
+    text-align: center;
+    color:purple;
+}
+
+.gallery img {
+    width: 80%;
+    max-width: 600px;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* Buttons */
+.buttons {
+    margin-top: 20px;
+}
+
+button {
+    padding: 10px 20px;
+    border: none;
+    background: #e91e63;
+    color: white;
+    cursor: pointer;
+    margin: 5px;
+    border-radius: 5px;
+}
+
+button:hover {
+    background: #c2185b;
+}
+
+/* Services */
+.services {
+    background: pink;
+    color:purple;
+    padding: 40px;
+    text-align: center;
+}
+
+.service-box {
+    display: inline-block;
+    width: 200px;
+    margin: 20px;
+    padding: 20px;
+    background:plum;
+    border-radius: 10px;
+  box-shadow: 0px 5px 10px purple;
+}
+
+/* Footer */
+footer {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- Hero Section -->
+<div class="hero">
+    <h1>Welcome to Seri Qamar Beauty Salon</h1>
+</div>
+
+<!-- Virtual Tour Gallery -->
+<div class="gallery">
+    <h2>Salon Virtual Tour</h2>
+    <img id="slider" src="a (1).jpg">
+
+    <div class="buttons">
+        <button onclick="prevImage()">Previous</button>
+        <button onclick="nextImage()">Next</button>
+    </div>
+</div>
+
+<!-- Services -->
+<div class="services">
+    <h2>Our Services</h2>
+
+    <div class="service-box">Hair Styling</div>
+    <div class="service-box">Makeup</div>
+    <div class="service-box">Facials</div>
+    <div class="service-box">Manicure</div>
+</div>
+
+<!-- Footer -->
+<footer>
+    <p>Contact us: 0328-8781327</p>
+</footer>
+
+<script>
+const images = [
+    "images.jpg",
+    "https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f",
+    "https://images.unsplash.com/photo-1600948836101-f9ffda59d250",
+    "https://images.unsplash.com/photo-1580618672591-eb180b1a973f"
+];
+
+let index = 0;
+
+function showImage() {
+    document.getElementById("slider").src = images[index];
+}
+
+function nextImage() {
+    index = (index + 1) % images.length;
+    showImage();
+}
+
+function prevImage() {
+    index = (index - 1 + images.length) % images.length;
+    showImage();
+}
+
+// Auto slideshow
+setInterval(nextImage, 3000);
+</script>
+  <a href="Index.html"><button>Index</button></a>
+</body>
+</html>

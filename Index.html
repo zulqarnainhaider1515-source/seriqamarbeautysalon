@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beauty Salon</title>
+    <style>
+          #main{position: relative;
+    height: 500px;
+    width:100%;
+   margin-top:10px;}
+   img{height:500px;
+width:100%;}
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;background-color:lightpink;
+        }
+
+        /* Navbar */
+        header {
+            background: #ff69b4;
+            color: purple;
+            padding: 15px;
+            text-align: center;
+        }
+       
+        nav a {
+            color: purple;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        
+        }
+ .body{margin:50px;padding:20%;}
+        ul{list-style-type:none;
+          background-color:lightcoral;
+          color:white;}
+          ul li{display:inline-block;
+        padding:20px;}
+        ul li:hover{background-color:green;
+                   color:white;}
+         .dropdown{display:none;}
+         ul li:hover .dropdown{display:block;
+                       position:absolute;
+                    margin-right:10cm;
+                    margin-top:0.50cm;}
+                    .dropdown ul li{display:block;} 
+                    .a{display:block;
+                       position:absolute;
+                    margin-left:3.5cm;
+                    margin-top:0.50cm;}
+                    .dropdown-content a:hover{background-color:#f1f1f1;}
+.dropdown:hover .dropdown-content{display:block;}
+
+ .dropbtn{background-color:#4caf50;
+        color:white;
+    padding:16px;
+font-size:large;
+border:none;
+cursor:pointer;}
+.dropdown-content{display:none;
+position:absolute;
+background-color:#f9f9f9;
+min-width:160px;
+box-shadow:0px 8px 16px 0px rgba(0,0,0,0.2);
+z-index:1;}
+        /* Hero Section */
+        .hero {
+            background: url('https://via.placeholder.com/1200x500') no-repeat center/cover;
+            height: 400px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: purple;
+            font-size: 40px;
+            font-weight: bold;
+        }
+
+        /* Section Styling */
+        section {
+            padding: 40px;
+            text-align: center; color:purple;
+        }
+
+        /* Services */
+        .services {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+        }
+
+        .service-box {
+            width: 250px;
+            padding: 10px;
+            margin: 10px;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+        }
+
+        /* Gallery */
+        .gallery img {
+            width: 200px;
+            margin: 10px;
+            border-radius: 10px;
+height:150px;        }
+
+        /* Footer */
+        footer {
+            background: #333;
+            color: white;
+            padding: 20px;
+        }
+        
+        a{text-decoration:dashed;}
+        .navbar{background-color:pink;
+        font-family:callibri;padding-right:15px;
+         padding-left:15px; margin-top:30px;}
+         .navdiv{display:flex;
+                align-items:center; justify-content:space-between;}
+                .logo{font-family:50px;
+                font-weight:600px;color:purple;}
+          li{list-style:none;display:inline-block;}
+          li a{color:purple;font-family:10px;
+             font-weight:bold;
+            margin-right:50px;}
+            button{background-color:black;
+             margin-left:10px;
+            border-radius:10px;
+           padding:10px;width:90px;}
+           button a{color:purple;font-weight:bold;
+                   font-size:15px;}
+                    ul li:hover{background-color:plum;
+                   color:white;}
+         
+         ul li:hover .dropdown{display:block;
+                       position:absolute;
+                    margin-left:0.27cm;
+                    margin-top:0.29cm;}
+                    .dropdown ul li{display:block;} 
+                        .dropdown{display:none;}
+                       
+    </style>
+</head>
+<body>
+
+<header>
+     <nav>
+        <ul>
+        <li> <a href="Home.html">Home</a></li>
+        <li><a href="About us.html">About Us▼</a>
+         <div class="dropdown">
+            <ul><li><a href="choose.html">Why Choose Us</a></li>
+                <li><a href="our team.html">Our Stylist</a></li>
+            <li><a href="career.html">Career</a></li></ul>
+         </div></li>
+
+        <li>   <a href="services.html">services▼</a>
+            <div class="dropdown">
+                  
+        
+                <ul>
+                    <li>
+                    <a href="hair.html">Hair Services</a>
+                    </li>
+                    <li><a href="makeup.html">Bridal,Glam,Party Makeup services</a>
+                       </li>
+                        <li><a href="bridal.html">pakages</a></li>
+                
+                    <li><a href="facial.html">Facial services</a></li>
+                    <li><a href="nail.html">Nail extension services</a></li>
+                    <li><a href="manicure,padicure.html">Manicure,Pedicure services</a></li>
+                    </ul></div></li>
+
+         <li><a href="gallery.html">Gallery▼</a>
+         <div class="dropdown"><ul><li><a href="transformation.html">Transformation</a></li>
+            <li><a href="client.html">Client Review</a></li>
+            <li><a href="virtual.html">virtual tour</a></li>
+        </ul></div></li>
+
+<li><a href="promotion.html">Promotional page▼</a>
+ <div class="dropdown"><ul><li>
+    <a href="Discount.html">Offers & Discount</a> </li>
+ <li><a href="membership.html">Membership package</a></li>
+  <li><a href="voucher.html">Card and Vouchers</a></li>
+</ul></div></li>
+
+        <li>    <a href="Contact us.html">Contact▼</a>
+            <div class="dropdown"><ul><li><a href="phone.html">Phone number</a></li>
+            <li><a href="email.html">Through Email</a></li>
+</ul></div> </li></ul>
+    
+    </nav>
+
+    <h1>Seri Qamar Beauty Salon</h1>
+    <img src="S.jpg"></header>
+   
+             <div id="main">
+                <img  src="images.jpg" id="slideimage">
+             </div>  
+ <script>
+                function first(){
+                    document.getElementById("slideimage").src="a (38).jpg";
+                }
+                setInterval(first,2000);
+                   function second(){
+                    document.getElementById("slideimage").src="a (7).jpg";
+                }
+                setInterval(second,4000);
+                   function third(){
+                    document.getElementById("slideimage").src="a (42).jpg";
+                }
+                setInterval(third,6000);
+                   function forth(){
+                    document.getElementById("slideimage").src="a (24).jpg";
+                }
+                setInterval(forth,8000);
+                  function fifth(){
+                    document.getElementById("slideimage").src="a (35).jpg";
+                }
+                setInterval(fifth,10000);
+                   function six(){
+                    document.getElementById("slideimage").src="a (16).jpg";
+                }
+                setInterval(six,12000);
+                   function seventh(){
+                    document.getElementById("slideimage").src="a (31).jpg";
+                             setInterval(seventh,14000);}
+                   function eight(){
+                    document.getElementById("slideimage").src="a (29).jpg";
+                }
+                setInterval(eight,16000);
+                   function nine(){
+                    document.getElementById("slideimage").src="a (11).jpg";
+                }
+                setInterval(nine,18000);
+                   function ten(){
+                    document.getElementById("slideimage").src="a (50).jpg";
+                }
+               setInterval(ten,20000);
+                   function eleven(){
+                    document.getElementById("slideimage").src="a (13).jpg";
+                }
+                setInterval(eleven,22000);
+                   function twelve(){
+                    document.getElementById("slideimage").src="a (14).jpg";
+                }
+                setInterval(twelve,24000);
+                   function thirteen(){
+                    document.getElementById("slideimage").src="a (16).jpg";
+                }
+                setInterval(thirteen,26000);
+                   function forteen(){
+                    document.getElementById("slideimage").src="a (47).jpg";
+                }
+                setInterval(forteen,28000);
+                   function fifteen(){
+                    document.getElementById("slideimage").src="a (40).jpg";
+                }
+                setInterval(fifteen,30000);
+                   function sixteen(){
+                    document.getElementById("slideimage").src="a (52).jpg";
+                }
+                setInterval(sixteen,32000);
+                   function ten(){
+                    document.getElementById("slideimage").src="a (2).jpg";
+                }
+                setInterval(seventeen,34000);
+                </script>
+<div class="hero">
+    Be Beautiful, Be Confident
+</div>
+
+<section>
+    <h2>Our Services</h2>
+    <div class="services">
+        <div class="service-box">
+            <h3>Hair Styling</h3>
+            <p>Professional haircuts & styling.</p>
+            <img src="download (14).jpg">
+        </div>
+        <div class="service-box">
+            <h3>Makeup</h3>
+            <p>Bridal & party makeup services.</p>
+            <img src="download (22).jpg">
+        </div>
+        <div class="service-box">
+            <h3>Facial</h3>
+            <p>Relaxing skincare treatments.</p>
+            <img src="download (9).jpg">
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>About Us</h2>
+    <p>We provide the best beauty services to make you look and feel amazing.</p>
+</section>
+
+<section class="gallery">
+    <h2>Gallery</h2>
+    <img src="images (1).jpg">
+    <img src="images (17).jpg">
+    <img src="images (4).jpg">
+    <img src="images (13).jpg">
+</section>
+
+<footer>
+    <p>Contact us: +92 3019356761| Sari Qamar beauty@email.com</p>
+</footer>
+  <nav class="navbar">
+        <div class="navdiv">
+            <div class="logo"><a href="a">SARI QAMAR BEAUTY SALOON</a></div>
+            <ul>
+                <li><a href="instagram.html">Instagram</a></li>
+    
+                <li><a href="youtube.html">Youtube</a></li>
+                <li><a href="policies.html">Policies</a></li>
+                <button><a href="booking.html">Sign In</a></button>
+                <button><a href="privacy.html">Sign Out</a></button>
+            </ul>
+        </div>
+    </nav>
+    
+     <a href="#top">Go to top</a> 
+</body>
+</html>

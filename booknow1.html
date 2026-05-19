@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Salon Appointment</title>
+    <style>
+        body {
+    font-family: Arial;
+    background: #fce4ec;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    background: palevioletred;
+    padding: 25px;
+    border-radius: 10px;
+    width: 350px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.2);
+}
+
+h2 {
+    text-align: center;
+    color: #d81b60;
+}
+
+input, select, button {
+    width: 100%;
+    margin: 10px 0;
+    padding: 10px;
+    border-radius: 15px;
+    border: 1px solid #ccc;
+
+}
+
+button {
+    background: #d81b60;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #ad1457;
+}
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>Book Your Appointment</h2>
+
+    <form id="bookingForm">
+        <input type="text" placeholder="Full Name" id="name" required>
+
+        <input type="tel" placeholder="Phone Number" id="phone" required>
+
+        <select id="service" required>
+            <option value="">Select Service</option>
+            <option>Haircut</option>
+            <option>hair color</option>
+            <option>kareetin hair</option>
+            <option>hair styling</option>
+            
+        </select>
+
+        <input type="date" id="date" required>
+<select id="time">
+    <option>10:00 AM</option>
+    <option>11:00 AM</option>
+    <option>12:00 PM</option>
+</select>
+        
+
+        <button type="submit">Book Now</button>
+    </form>
+
+    <p id="message"></p>
+</div>
+<a href="hair.html">Go to hair page</a>
+<script>
+document.getElementById("bookingForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    let name = document.getElementById("name").value;
+    let service = document.getElementById("service").value;
+    let date = document.getElementById("date").value;
+    let time = document.getElementById("time").value;
+
+    if (!name || !service || !date || !time) {
+        document.getElementById("message").innerText = "Please fill all fields!";
+        return;
+    }
+
+    document.getElementById("message").innerText =
+        `Appointment booked for ${name} on ${date} at ${time}`;
+});
+let today = new Date().toISOString().split("T")[0];
+document.getElementById("date").setAttribute("min", today);
+let bookings = JSON.parse(localStorage.getItem("appointments")) || [];
+bookings.push({name, service, date, time});
+localStorage.setItem("appointments", JSON.stringify(bookings));
+</script>
+</body>
+</html>

@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Beauty Salon - Gift Cards</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: 'Segoe UI', sans-serif;
+        background: pink;
+        color: #333;
+    }
+
+    header {
+        background: #ff85a2;
+        color: purple;
+        padding: 20px;
+        text-align: center;
+    }
+
+    .container {
+        max-width: 1000px;
+        margin: auto;
+        padding: 20px;
+    }
+
+    h2 {
+        text-align: center;
+        color: #ff4d79;
+    }
+
+    .cards {
+        display: flex;
+        gap: 20px;
+        flex-wrap: wrap;
+        justify-content: center;
+        margin-top: 20px;
+    }
+
+    .card {
+        background: white;
+        border-radius: 10px;
+        padding: 20px;
+        width: 200px;
+        text-align: center;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    .card:hover {
+        transform: scale(1.05);
+        background: #ffe3ea;
+    }
+
+    .card.selected {
+        border: 2px solid #ff4d79;
+    }
+
+    .custom {
+        text-align: center;
+        margin-top: 20px;
+    }
+
+    input[type="number"] {
+        padding: 10px;
+        width: 200px;
+        border-radius: 5px;
+        border: 1px solid #ccc;
+    }
+
+    button {
+        margin-top: 15px;
+        padding: 12px 25px;
+        border: none;
+        background: #ff4d79;
+        color: white;
+        font-size: 16px;
+        border-radius: 5px;
+        cursor: pointer;
+    }
+
+    button:hover {
+        background: #e6005c;
+    }
+
+    .voucher-preview {
+        margin-top: 30px;
+        padding: 20px;
+        border-radius: 10px;
+        background: white;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        display: none;
+        text-align: center;
+    }
+
+    .voucher-preview h3 {
+        color: #ff4d79;
+    }
+
+    footer {
+        text-align: center;
+        padding: 15px;
+        margin-top: 40px;
+        background: #ff85a2;
+        color:purple;
+    }
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Seri Qamar Beauty Salon Gift Cards 💖</h1>
+    <p>Give the gift of beauty & relaxation</p>
+</header>
+
+<div class="container">
+
+    <h2>Select a Gift Card</h2>
+
+    <div class="cards">
+        <div class="card" onclick="selectAmount(1000)">Rs 1000</div>
+        <div class="card" onclick="selectAmount(2500)">Rs 2500</div>
+        <div class="card" onclick="selectAmount(5000)">Rs 5000</div>
+        <div class="card" onclick="selectAmount(10000)">Rs 10000</div>
+    </div>
+
+    <div class="custom">
+        <p>Or enter custom amount</p>
+        <input type="number" id="customAmount" placeholder="Enter amount">
+        <br>
+        <button onclick="generateVoucher()">Generate Voucher</button>
+    </div>
+
+    <div class="voucher-preview" id="voucher">
+        <h3>🎁 Your Gift Voucher</h3>
+        <p id="voucherAmount"></p>
+        <p>Valid for all salon services</p>
+        <p><strong>Beauty Salon</strong></p>
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 Beauty Salon | All Rights Reserved</p>
+</footer>
+
+<script>
+    let selectedAmount = 0;
+
+    function selectAmount(amount) {
+        selectedAmount = amount;
+
+        document.querySelectorAll('.card').forEach(card => {
+            card.classList.remove('selected');
+        });
+
+        event.target.classList.add('selected');
+    }
+
+    function generateVoucher() {
+        let custom = document.getElementById('customAmount').value;
+
+        let finalAmount = custom ? custom : selectedAmount;
+
+        if (!finalAmount || finalAmount <= 0) {
+            alert("Please select or enter a valid amount");
+            return;
+        }
+
+        document.getElementById('voucherAmount').innerText = "Amount: Rs " + finalAmount;
+        document.getElementById('voucher').style.display = "block";
+    }
+</script>
+<a href="Index.html"><button>Index</button></a>
+</body>
+</html>
